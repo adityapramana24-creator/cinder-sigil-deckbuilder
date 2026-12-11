@@ -1,0 +1,29 @@
+/* Cinder Sigil — page chrome around the game canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #120a04;
+  color: #e8dcc0;
+  font-family: Verdana, sans-serif;
+}
+#wrap {
+  max-width: 1296px;
+  margin: 0 auto;
+  padding: 8px;
+  box-sizing: border-box;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1a0d05;
+  border: 2px solid #7a3b12;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#hint {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 13px;
+  color: #8a7a68;
+}
